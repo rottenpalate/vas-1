@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "name": "Canvas Lite (Mobile)",
+  "identifier": "canvas_lite_mobile",
+  "author": "rottenpalate",
+  "github": "https://github.com/rottenpalate/vas-1",
+  "homepage": "https://github.com/rottenpalate/vas-1",
+  "description": "Ultra-lightweight mobile UI overhaul: quick taskbar, sleeker chat/composer spacing, cleaner chrome, and typing reflow boost. Zero frameworks, zero keystroke hooks.",
+  "permissions": [],
+  "entry_frontend": "dist/frontend.js",
+  "minimum_lumiverse_version": "0.1.0"
+}
